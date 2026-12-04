@@ -25,3 +25,11 @@
 La source GitHub Pages de type GitHub Actions est activée. Le workflow `deploy.yml` valide les ressources publiques avant de confirmer l’adresse.
 
 Le premier workflow de compilation a validé le code et l’économie, puis a échoué à l’installation de Playwright. Le runner `ubuntu-latest` utilisait Ubuntu 26.04, que la version épinglée de Playwright ne prend pas en charge. La configuration cible Ubuntu 24.04.
+
+La publication a réussi le 4 décembre 2026 pour la compilation `a0ca19391fe38658`. L’accueil, le manifeste, le Service Worker, le catalogue, l’icône iOS et la planche ont répondu en HTTP 200. Un essai Chromium sur l’adresse HTTPS a rempli une zone par toucher, coupé la connexion et retrouvé le dessin à 6 % après rechargement. [Site public](https://kbb7359-png.github.io/Magic_color/)
+
+- [Validation du contenu sur main](https://github.com/kbb7359-png/Magic_color/actions/runs/47410896672)
+- [Compilation et tests](https://github.com/kbb7359-png/Magic_color/actions/runs/47410896342)
+- [Déploiement GitHub Pages](https://github.com/kbb7359-png/Magic_color/actions/runs/47412783692)
+- [Rapports et captures du déploiement](https://github.com/kbb7359-png/Magic_color/actions/runs/47412783692/artifacts/15882902180)
+- [Archive et journal de production](https://github.com/kbb7359-png/Magic_color/actions/runs/47412783692/artifacts/15883296668)

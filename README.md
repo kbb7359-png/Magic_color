@@ -2,8 +2,9 @@
 
 Magic Color est un atelier de coloriage par numéros pour iPhone, Android et ordinateur. La version 1.0.0 contient 50 compositions vectorielles originales et 3 310 zones réparties entre dix univers et cinq difficultés.
 
+- [Jouer à Magic Color](https://kbb7359-png.github.io/Magic_color/)
 - [Installation sur iPhone et Android](docs/installation.md)
-- [Planche des illustrations](docs/planche.html)
+- [Planche des illustrations](https://kbb7359-png.github.io/Magic_color/planche.html)
 - [Validation des 50 niveaux](docs/validation-niveaux.md)
 - [État du projet](PROJECT_STATE.md)
 - [Rapport de tests](TEST_REPORT.md)

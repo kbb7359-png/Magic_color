@@ -19,7 +19,9 @@ Version applicative **1.0.0**. Dépôt `kbb7359-png/Magic_color`, branche de dé
 
 ## Vérification et déploiement
 
-Consulte [TEST_REPORT.md](TEST_REPORT.md) pour les résultats et le lien de publication. Les 50 œuvres et l’économie sont couvertes par [le rapport de validation](docs/validation-niveaux.md). La source Pages de type GitHub Actions est activée.
+Publication GitHub Pages vérifiée depuis `main` au commit `6ee9f186633455181f6d1559e72e11e5e1612148`. Compilation publique `a0ca19391fe38658`. [Jouer à Magic Color](https://kbb7359-png.github.io/Magic_color/)
+
+Les cinq tests unitaires, les quinze scénarios Playwright et la prise en main hors connexion en production sont réussis. Les 50 œuvres et l’économie sont couvertes par [le rapport de validation](docs/validation-niveaux.md). Les captures, les artefacts et les contrôles sur appareils restants figurent dans [TEST_REPORT.md](TEST_REPORT.md).
 
 ## Prochaine étape
 
