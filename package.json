@@ -1,0 +1,18 @@
+{
+  "name": "magic-color",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "art": "node scripts/generate.mjs",
+    "validate": "node scripts/validate.mjs",
+    "check": "node scripts/check.mjs",
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/serve.mjs",
+    "test": "node --test tests/unit/*.test.mjs",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.56.1"
+  }
+}

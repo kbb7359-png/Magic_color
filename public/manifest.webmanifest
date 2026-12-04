@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "Magic Color",
+  "short_name": "Magic Color",
+  "description": "Un atelier de coloriage magique par numéros.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#241a3f",
+  "background_color": "#f9f4f1",
+  "icons": [
+    { "src": "./icons/app-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/app-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/mask-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

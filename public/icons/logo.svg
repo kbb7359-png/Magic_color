@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#51366f"/><stop offset="1" stop-color="#221635"/></linearGradient>
+    <linearGradient id="petal" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#ffd7b1"/><stop offset="1" stop-color="#e487bb"/></linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="115" fill="url(#bg)"/>
+  <path d="M256 97C246 193 216 234 119 256C216 278 246 319 256 415C274 319 303 275 395 256C303 235 276 193 256 97Z" fill="url(#petal)"/>
+  <path d="M256 97C276 193 303 235 395 256C323 256 280 269 256 303C270 243 268 191 256 97Z" fill="#fbe3bf"/>
+  <path d="M256 415C246 319 216 278 119 256C184 253 231 233 256 195C236 256 243 333 256 415Z" fill="#bdaaf5"/>
+  <path d="M356 128Q394 120 400 85Q408 122 443 128Q409 135 400 170Q393 135 356 128ZM81 373Q111 369 117 343Q124 370 153 373Q124 379 117 408Q111 381 81 373Z" fill="#fbe3bf"/>
+</svg>

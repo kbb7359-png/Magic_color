@@ -1,0 +1,533 @@
+{
+  "categories": [
+    {
+      "id": "animaux",
+      "title": "Animaux"
+    },
+    {
+      "id": "nature",
+      "title": "Nature"
+    },
+    {
+      "id": "paysages",
+      "title": "Paysages"
+    },
+    {
+      "id": "mandalas",
+      "title": "Mandalas"
+    },
+    {
+      "id": "fantaisie",
+      "title": "Fantaisie"
+    },
+    {
+      "id": "espace",
+      "title": "Espace"
+    },
+    {
+      "id": "oceans",
+      "title": "Océans"
+    },
+    {
+      "id": "architecture",
+      "title": "Architecture"
+    },
+    {
+      "id": "japon",
+      "title": "Univers japonais"
+    },
+    {
+      "id": "mythologie",
+      "title": "Créatures mythologiques"
+    }
+  ],
+  "difficulties": [
+    {
+      "title": "Découverte",
+      "coins": 25,
+      "xp": 50,
+      "min": 10,
+      "max": 20
+    },
+    {
+      "title": "Facile",
+      "coins": 40,
+      "xp": 80,
+      "min": 21,
+      "max": 40
+    },
+    {
+      "title": "Intermédiaire",
+      "coins": 60,
+      "xp": 120,
+      "min": 41,
+      "max": 70
+    },
+    {
+      "title": "Difficile",
+      "coins": 90,
+      "xp": 180,
+      "min": 71,
+      "max": 120
+    },
+    {
+      "title": "Expert",
+      "coins": 150,
+      "xp": 300,
+      "min": 121,
+      "max": 200
+    }
+  ],
+  "levels": [
+    {
+      "id": "renard",
+      "title": "Le renard de l’aube",
+      "category": "animaux",
+      "difficulty": 0,
+      "total": 18,
+      "unlock": 0,
+      "color": "#eed1d3"
+    },
+    {
+      "id": "bouquet",
+      "title": "Bouquet du matin",
+      "category": "nature",
+      "difficulty": 0,
+      "total": 18,
+      "unlock": 0,
+      "color": "#d6e5cb"
+    },
+    {
+      "id": "montagnes",
+      "title": "L’aube sur les sommets",
+      "category": "paysages",
+      "difficulty": 0,
+      "total": 18,
+      "unlock": 0,
+      "color": "#b2b6dc"
+    },
+    {
+      "id": "soleil",
+      "title": "Le soleil des songes",
+      "category": "mandalas",
+      "difficulty": 0,
+      "total": 18,
+      "unlock": 0,
+      "color": "#f1deb2"
+    },
+    {
+      "id": "maison-fee",
+      "title": "La maison des lucioles",
+      "category": "fantaisie",
+      "difficulty": 0,
+      "total": 18,
+      "unlock": 0,
+      "color": "#d6e5cb"
+    },
+    {
+      "id": "saturne",
+      "title": "Les anneaux de miel",
+      "category": "espace",
+      "difficulty": 0,
+      "total": 18,
+      "unlock": 0,
+      "color": "#c5b8df"
+    },
+    {
+      "id": "tortue",
+      "title": "La tortue des lagons",
+      "category": "oceans",
+      "difficulty": 0,
+      "total": 18,
+      "unlock": 0,
+      "color": "#c1e8df"
+    },
+    {
+      "id": "phare",
+      "title": "Le phare des marées",
+      "category": "architecture",
+      "difficulty": 0,
+      "total": 18,
+      "unlock": 0,
+      "color": "#c1e8df"
+    },
+    {
+      "id": "sakura",
+      "title": "Le jardin des sakura",
+      "category": "japon",
+      "difficulty": 0,
+      "total": 18,
+      "unlock": 0,
+      "color": "#eac6d5"
+    },
+    {
+      "id": "licorne",
+      "title": "La licorne de porcelaine",
+      "category": "mythologie",
+      "difficulty": 0,
+      "total": 18,
+      "unlock": 0,
+      "color": "#eac6d5"
+    },
+    {
+      "id": "chat",
+      "title": "La sieste de Mirabelle",
+      "category": "animaux",
+      "difficulty": 1,
+      "total": 32,
+      "unlock": 0,
+      "color": "#eac6d5"
+    },
+    {
+      "id": "erable",
+      "title": "L’érable de cuivre",
+      "category": "nature",
+      "difficulty": 1,
+      "total": 32,
+      "unlock": 0,
+      "color": "#f1deb2"
+    },
+    {
+      "id": "cascade",
+      "title": "La cascade turquoise",
+      "category": "paysages",
+      "difficulty": 1,
+      "total": 32,
+      "unlock": 0,
+      "color": "#c1e8df"
+    },
+    {
+      "id": "lotus",
+      "title": "Lotus de satin",
+      "category": "mandalas",
+      "difficulty": 1,
+      "total": 32,
+      "unlock": 0,
+      "color": "#eac6d5"
+    },
+    {
+      "id": "chateau",
+      "title": "Le château des nuages",
+      "category": "fantaisie",
+      "difficulty": 1,
+      "total": 32,
+      "unlock": 0,
+      "color": "#c5b8df"
+    },
+    {
+      "id": "astronaute",
+      "title": "Une pause en orbite",
+      "category": "espace",
+      "difficulty": 1,
+      "total": 32,
+      "unlock": 0,
+      "color": "#c1e8df"
+    },
+    {
+      "id": "dauphin",
+      "title": "Le saut du dauphin",
+      "category": "oceans",
+      "difficulty": 1,
+      "total": 32,
+      "unlock": 0,
+      "color": "#c1e8df"
+    },
+    {
+      "id": "village",
+      "title": "Les toits de praline",
+      "category": "architecture",
+      "difficulty": 1,
+      "total": 32,
+      "unlock": 0,
+      "color": "#f1deb2"
+    },
+    {
+      "id": "torii",
+      "title": "Le torii de brume",
+      "category": "japon",
+      "difficulty": 1,
+      "total": 32,
+      "unlock": 0,
+      "color": "#c5e1d6"
+    },
+    {
+      "id": "phenix",
+      "title": "Le phénix de braise",
+      "category": "mythologie",
+      "difficulty": 1,
+      "total": 32,
+      "unlock": 0,
+      "color": "#eed1d3"
+    },
+    {
+      "id": "tigre",
+      "title": "Le tigre de safran",
+      "category": "animaux",
+      "difficulty": 2,
+      "total": 55,
+      "unlock": 1,
+      "color": "#f1deb2"
+    },
+    {
+      "id": "iris",
+      "title": "L’iris de minuit",
+      "category": "nature",
+      "difficulty": 2,
+      "total": 55,
+      "unlock": 2,
+      "color": "#c5b8df"
+    },
+    {
+      "id": "desert",
+      "title": "Les dunes de cannelle",
+      "category": "paysages",
+      "difficulty": 2,
+      "total": 55,
+      "unlock": 3,
+      "color": "#f1deb2"
+    },
+    {
+      "id": "constellation",
+      "title": "La rosace des astres",
+      "category": "mandalas",
+      "difficulty": 2,
+      "total": 55,
+      "unlock": 4,
+      "color": "#b2b6dc"
+    },
+    {
+      "id": "grimoire",
+      "title": "Le grimoire vivant",
+      "category": "fantaisie",
+      "difficulty": 2,
+      "total": 55,
+      "unlock": 5,
+      "color": "#b2b6dc"
+    },
+    {
+      "id": "comete",
+      "title": "La comète framboise",
+      "category": "espace",
+      "difficulty": 2,
+      "total": 55,
+      "unlock": 6,
+      "color": "#b2b6dc"
+    },
+    {
+      "id": "meduses",
+      "title": "Les veilleuses du large",
+      "category": "oceans",
+      "difficulty": 2,
+      "total": 55,
+      "unlock": 7,
+      "color": "#c5b8df"
+    },
+    {
+      "id": "bibliotheque",
+      "title": "La bibliothèque aux étoiles",
+      "category": "architecture",
+      "difficulty": 2,
+      "total": 55,
+      "unlock": 8,
+      "color": "#c5b8df"
+    },
+    {
+      "id": "koi",
+      "title": "Les carpes du bassin",
+      "category": "japon",
+      "difficulty": 2,
+      "total": 55,
+      "unlock": 9,
+      "color": "#c1e8df"
+    },
+    {
+      "id": "dragon",
+      "title": "Le dragon de jade",
+      "category": "mythologie",
+      "difficulty": 2,
+      "total": 55,
+      "unlock": 10,
+      "color": "#c5e1d6"
+    },
+    {
+      "id": "loup",
+      "title": "Le loup de la lune",
+      "category": "animaux",
+      "difficulty": 3,
+      "total": 91,
+      "unlock": 11,
+      "color": "#b2b6dc"
+    },
+    {
+      "id": "serre",
+      "title": "La serre des herbes",
+      "category": "nature",
+      "difficulty": 3,
+      "total": 91,
+      "unlock": 12,
+      "color": "#c5e1d6"
+    },
+    {
+      "id": "fjord",
+      "title": "Les feux du fjord",
+      "category": "paysages",
+      "difficulty": 3,
+      "total": 91,
+      "unlock": 13,
+      "color": "#c5b8df"
+    },
+    {
+      "id": "givre",
+      "title": "Le cristal de givre",
+      "category": "mandalas",
+      "difficulty": 3,
+      "total": 91,
+      "unlock": 14,
+      "color": "#c1e8df"
+    },
+    {
+      "id": "cle",
+      "title": "La clef des songes",
+      "category": "fantaisie",
+      "difficulty": 3,
+      "total": 91,
+      "unlock": 15,
+      "color": "#f1deb2"
+    },
+    {
+      "id": "observatoire",
+      "title": "L’observatoire des lunes",
+      "category": "espace",
+      "difficulty": 3,
+      "total": 91,
+      "unlock": 16,
+      "color": "#b2b6dc"
+    },
+    {
+      "id": "poulpe",
+      "title": "Le poulpe du corail",
+      "category": "oceans",
+      "difficulty": 3,
+      "total": 91,
+      "unlock": 17,
+      "color": "#eac6d5"
+    },
+    {
+      "id": "pont",
+      "title": "Le pont des glycines",
+      "category": "architecture",
+      "difficulty": 3,
+      "total": 91,
+      "unlock": 18,
+      "color": "#eac6d5"
+    },
+    {
+      "id": "grues",
+      "title": "Les grues de papier",
+      "category": "japon",
+      "difficulty": 3,
+      "total": 91,
+      "unlock": 19,
+      "color": "#c5b8df"
+    },
+    {
+      "id": "sirene",
+      "title": "La sirène des perles",
+      "category": "mythologie",
+      "difficulty": 3,
+      "total": 91,
+      "unlock": 20,
+      "color": "#c1e8df"
+    },
+    {
+      "id": "papillons",
+      "title": "La danse des papillons",
+      "category": "animaux",
+      "difficulty": 4,
+      "total": 135,
+      "unlock": 21,
+      "color": "#eac6d5"
+    },
+    {
+      "id": "champignons",
+      "title": "La clairière secrète",
+      "category": "nature",
+      "difficulty": 4,
+      "total": 135,
+      "unlock": 22,
+      "color": "#d6e5cb"
+    },
+    {
+      "id": "toscane",
+      "title": "Les collines d’ambre",
+      "category": "paysages",
+      "difficulty": 4,
+      "total": 135,
+      "unlock": 23,
+      "color": "#f1deb2"
+    },
+    {
+      "id": "calice",
+      "title": "Le calice de nacre",
+      "category": "mandalas",
+      "difficulty": 4,
+      "total": 135,
+      "unlock": 24,
+      "color": "#c5e1d6"
+    },
+    {
+      "id": "cristaux",
+      "title": "La grotte aux cristaux",
+      "category": "fantaisie",
+      "difficulty": 4,
+      "total": 135,
+      "unlock": 25,
+      "color": "#c5b8df"
+    },
+    {
+      "id": "nebuleuse",
+      "title": "La nébuleuse des roses",
+      "category": "espace",
+      "difficulty": 4,
+      "total": 135,
+      "unlock": 26,
+      "color": "#eac6d5"
+    },
+    {
+      "id": "baleine",
+      "title": "La baleine des aurores",
+      "category": "oceans",
+      "difficulty": 4,
+      "total": 135,
+      "unlock": 27,
+      "color": "#b2b6dc"
+    },
+    {
+      "id": "palais",
+      "title": "Le palais des mille arches",
+      "category": "architecture",
+      "difficulty": 4,
+      "total": 135,
+      "unlock": 28,
+      "color": "#c5e1d6"
+    },
+    {
+      "id": "lanterne",
+      "title": "La fête des lanternes",
+      "category": "japon",
+      "difficulty": 4,
+      "total": 135,
+      "unlock": 29,
+      "color": "#b2b6dc"
+    },
+    {
+      "id": "griffon",
+      "title": "Le griffon d’or",
+      "category": "mythologie",
+      "difficulty": 4,
+      "total": 135,
+      "unlock": 30,
+      "color": "#f1deb2"
+    }
+  ]
+}
