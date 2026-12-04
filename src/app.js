@@ -138,7 +138,10 @@ async function render({ scroll = true } = {}) {
   const id = ++renderId;
   const [screen, slug] = getRoute();
   teardown();
-  if (scroll) window.scrollTo(0, 0);
+  if (scroll) {
+    window.scrollTo(0, 0);
+    toast.classList.remove('visible');
+  }
   document.documentElement.classList.toggle('reduced', state.settings.reduced);
   document.body.classList.toggle('game-open', screen === 'dessin');
   audio.setTrack(0);
@@ -460,8 +463,8 @@ const actions = {
       recordUnlocks(state, catalog);
       audio.apply();
       await persist({ replace: true });
-      notify('L’atelier est réinitialisé.');
       await render();
+      notify('L’atelier est réinitialisé.');
     })),
 };
 
@@ -485,8 +488,8 @@ async function importFile(file) {
       settingsReturn = null;
       audio.apply();
       await persist({ replace: true });
-      notify('Sauvegarde restaurée.');
       await render();
+      notify('Sauvegarde restaurée.');
     });
   } catch (error) {
     notify(error instanceof SyntaxError ? 'Ce fichier de sauvegarde est illisible.' : error.message);

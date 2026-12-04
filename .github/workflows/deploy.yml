@@ -2,6 +2,11 @@ name: Déploiement GitHub Pages
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - README.md
+      - PROJECT_STATE.md
+      - ROADMAP.md
+      - TEST_REPORT.md
   workflow_dispatch:
 permissions:
   contents: read
@@ -14,7 +19,7 @@ jobs:
     uses: ./.github/workflows/ci.yml
   build:
     needs: checks
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -28,7 +33,7 @@ jobs:
           path: dist
   deploy:
     needs: build
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     permissions:
       pages: write
       id-token: write

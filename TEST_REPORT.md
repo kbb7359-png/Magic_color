@@ -9,8 +9,11 @@
 ## Vérification locale
 
 - 5 tests unitaires Node.js réussis.
-- La syntaxe, les icônes, le manifeste et les 171 ressources hors connexion sont vérifiés après compilation.
-- Les résultats Chromium et WebKit sont publiés avec les captures dans les artefacts du workflow.
+- Compilation de production réussie. La syntaxe, les icônes, le manifeste et les 171 ressources hors connexion sont vérifiés sous les deux casses du chemin Pages.
+- 15 scénarios Playwright réussis. Profils testés sous Chromium en 360 × 780, puis sous WebKit en 375 × 667 et 430 × 932. Ces profils utilisent des tailles de fenêtre représentatives.
+- Le serveur d’origine a été coupé pour vérifier les 50 fichiers de niveau, leurs 100 miniatures, la reprise du jeu et la conservation de la sauvegarde après activation d’un nouveau Service Worker. Chromium a aussi été basculé en mode hors connexion par Playwright.
+- Les premiers essais ont corrigé un défaut de passage entre les données du catalogue et le moteur, une annonce prématurée du cache et des sélecteurs de tests. L’émulation hors connexion de Playwright WebKit sur Windows renvoyait une erreur interne. La coupure du serveur permet de vérifier le cache sur ce moteur.
+- Onze captures réelles sont produites par profil. Les rapports et captures de l’intégration continue sont joints aux exécutions Actions.
 
 ## Essais sur appareils
 
@@ -19,4 +22,6 @@
 
 ## Déploiement
 
-La source GitHub Pages de type GitHub Actions a été activée pour le dépôt privé. Le workflow `deploy.yml` valide les ressources publiques avant de confirmer l’adresse.
+La source GitHub Pages de type GitHub Actions est activée. Le workflow `deploy.yml` valide les ressources publiques avant de confirmer l’adresse.
+
+Le premier workflow de compilation a validé le code et l’économie, puis a échoué à l’installation de Playwright. Le runner `ubuntu-latest` utilisait Ubuntu 26.04, que la version épinglée de Playwright ne prend pas en charge. La configuration cible Ubuntu 24.04.

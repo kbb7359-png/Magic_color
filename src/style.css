@@ -249,6 +249,10 @@ dialog::backdrop { background: #231634a6; }
   .home-progress { padding: 8px; gap: 7px; grid-template-columns: auto 1fr minmax(50px, 25%); }
   .level-medal { width: 36px; height: 36px; }
 }
+@media (max-width: 695px) and (max-height: 740px) {
+  .finished-page .page-title { margin-bottom: 12px; }
+  .finished-page .reveal-frame { width: min(100%, 38vh); }
+}
 @media (orientation: landscape) and (max-height: 480px) {
   .workshop { grid-template-columns: 1fr minmax(142px, 29%); grid-template-rows: auto auto minmax(0, 1fr); gap: 4px 9px; }
   .game-header, .game-progress { grid-column: 1 / -1; }
