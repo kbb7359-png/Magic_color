@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#241a3f">
+  <meta name="description" content="Un atelier de coloriage magique par numéros, à emporter partout.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Magic Color">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icons/logo.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-180.png">
+  <link rel="stylesheet" href="./src/style.css">
+  <title>Magic Color</title>
+</head>
+<body>
+  <div id="app">
+    <div class="splash" role="status">
+      <img src="./icons/logo.svg" width="84" height="84" alt="">
+      <strong>Magic Color</strong>
+      <span>Ouverture de l’atelier…</span>
+      <progress aria-label="Chargement de l’atelier"></progress>
+    </div>
+  </div>
+  <div id="notice" class="notice" role="status" aria-live="polite"></div>
+  <dialog id="modal" aria-labelledby="modal-title"></dialog>
+  <noscript>Active JavaScript pour ouvrir l’atelier Magic Color.</noscript>
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+name: Déploiement GitHub Pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: magic-color-pages
+  cancel-in-progress: false
+jobs:
+  checks:
+    if: github.ref == 'refs/heads/main'
+    uses: ./.github/workflows/ci.yml
+  build:
+    needs: checks
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/configure-pages@v5
+      - run: node scripts/build.mjs
+      - run: node scripts/check.mjs
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment
+      - name: Vérifier l’adresse publique
+        env:
+          PAGES_URL: ${{ steps.deployment.outputs.page_url }}
+        shell: bash
+        run: |
+          for file in index.html manifest.webmanifest sw.js catalog.json levels/renard.json icons/apple-180.png; do
+            curl --fail --silent --show-error --retry 7 --retry-all-errors --retry-delay 4 "${PAGES_URL%/}/$file" -o /tmp/magic-color-check
+            test -s /tmp/magic-color-check
+          done
+          printf '[Jouer à Magic Color](%s)\n' "$PAGES_URL" >> "$GITHUB_STEP_SUMMARY"

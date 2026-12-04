@@ -1,0 +1,47 @@
+name: Compilation et tests
+on:
+  push:
+    branches: ['codex/**']
+  pull_request:
+  workflow_dispatch:
+  workflow_call:
+permissions:
+  contents: read
+jobs:
+  verification:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci
+      - name: Compiler et vérifier
+        shell: bash
+        run: |
+          mkdir -p release
+          npm run build 2>&1 | tee release/compilation.log
+          npm run check
+          npm run validate
+          npm test
+          (cd dist && zip -q -r ../release/Magic-Color-v1.0.0.zip .)
+      - run: npx playwright install --with-deps chromium webkit
+      - run: npm run test:e2e
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: tests-et-captures
+          path: |
+            playwright-report/
+            test-results/
+            TEST_REPORT.md
+            docs/validation-niveaux.md
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: production
+          path: |
+            release/Magic-Color-v1.0.0.zip
+            release/compilation.log

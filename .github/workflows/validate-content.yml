@@ -1,0 +1,26 @@
+name: Validation du contenu
+on:
+  push:
+    branches: ['main', 'codex/**']
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  atlas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: node scripts/generate.mjs
+      - run: node scripts/validate.mjs
+      - run: git diff --exit-code -- public docs/planche.html docs/validation-niveaux.md
+      - uses: actions/upload-artifact@v4
+        with:
+          name: validation-atlas
+          path: |
+            docs/validation-niveaux.md
+            docs/planche.html
+            public/thumbnails/
